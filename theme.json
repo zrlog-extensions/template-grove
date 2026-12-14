@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "template-grove",
+  "name": "Grove",
+  "author": "ZrLog",
+  "description": "A digital garden of linked public notes.",
+  "repository": "https://example.invalid/template-grove",
+  "engine": "freemarker",
+  "sourceDirectory": ".",
+  "testedRuntime": "3.9.2",
+  "preview": "https://example.invalid/template-grove/preview.png",
+  "createdDate": "2026-12-13 00:00:00",
+  "tags": [
+    "林间"
+  ],
+  "distribution": {
+    "mode": "shared",
+    "target": "github-release"
+  },
+  "latestRelease": null
+}
